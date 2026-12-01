@@ -1,0 +1,11 @@
+body{font-family:Arial;background:#f2f2f2;margin:0;padding-bottom:50px}
+header{background:#0b5ed7;color:white;padding:20px;text-align:center}
+.filters{text-align:center;margin:10px}
+.filters button{padding:8px 14px;margin:3px;border:none;background:white;border-radius:20px}
+.card{background:white;margin:10px;padding:15px;border-radius:10px}
+.cat{font-size:12px;background:#ffc107;padding:3px 8px;border-radius:10px}
+.expired{background:#dc3545;color:white;padding:3px 8px;border-radius:10px;font-size:12px}
+input,select,textarea{width:95%;padding:10px;margin:5px 0;border:1px solid #ccc;border-radius:5px}
+.btn{background:#0b5ed7;color:white;padding:10px 20px;border:none;border-radius:5px;width:100%}
+.del{background:#dc3545;color:white;padding:5px 10px;border:none;border-radius:5px;margin-top:10px}
+.edit{background:#ffc107;color:black;padding:5px 10px;border:none;border-radius:5px;margin-top:10px;margin-right:5px}

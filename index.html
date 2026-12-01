@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Notice Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>📢 Campus Notice Hub</h1>
+<p>Kampala University - Works Offline</p>
+<p id="loginStatus">👤 Student Mode</p>
+</header>
+
+<div style="text-align:center;margin:10px">
+<input id="searchBox" placeholder="🔍 Search notice..." onkeyup="searchNotice()">
+<button onclick="staffLogin()">Staff Login</button>
+<button onclick="logout()" id="logoutBtn" style="display:none">Logout</button>
+</div>
+
+<div class="filters">
+<button onclick="showAll()">All</button>
+<button onclick="filterCat('Exam')">Exams</button>
+<button onclick="filterCat('Lecture')">Lectures</button>
+<button onclick="filterCat('Fees')">Fees</button>
+<button onclick="filterCat('Event')">Events</button>
+</div>
+
+<div id="list"></div>
+
+<div class="card" id="postBox" style="display:none">
+<h3 id="formTitle">+ Post New Notice (Staff Only)</h3>
+<input id="title" placeholder="Notice Title *">
+<select id="cat"><option>Exam</option><option>Lecture</option><option>Fees</option><option>Event</option></select>
+<select id="dept">
+  <option>Software Development</option>
+  <option>Information Technology</option>
+  <option>Business Administration</option>
+  <option>Education</option>
+  <option>Public Health</option>
+  <option>Nursing</option>
+  <option>All Departments</option>
+</select>
+<label>Expiry Date & Time:</label>
+<input type="datetime-local" id="expiry">
+<textarea id="msg" placeholder="Write notice here... *"></textarea>
+<button class="btn" id="publishBtn" onclick="addNotice()">Publish Notice</button>
+<button class="btn" id="cancelBtn" onclick="cancelEdit()" style="display:none;background:gray;margin-top:5px">Cancel Edit</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
